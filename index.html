@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>🐰 Talking Rabbitt – Conversational Data Analytics</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>🐰 Talking Rabbitt – AI Data Assistant</h1>
+
+<p>Upload a sales CSV and ask questions about your data.</p>
+
+<input type="file" id="csvFile" accept=".csv">
+
+<br><br>
+
+<input type="text" id="question" placeholder="Example: Which region has highest revenue?">
+
+<button onclick="analyze()">Analyze</button>
+
+<h3>Insight</h3>
+<p id="answer"></p>
+
+<canvas id="chart"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
